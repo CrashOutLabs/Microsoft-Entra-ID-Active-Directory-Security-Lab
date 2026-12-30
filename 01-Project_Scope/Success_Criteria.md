@@ -1,5 +1,7 @@
-1.10 Success Criteria
+## 1.10 Success Criteria
+
 The project will be considered successfully completed when:
+
 1.	All in-scope services have undergone a documented security assessment.
 2.	Applicable security controls available under the existing licensing model have been evaluated.
 3.	Authorized remediation activities have been implemented and validated.
