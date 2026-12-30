@@ -1,4 +1,4 @@
-1.2 Problem Statement
+## 1.2 Problem Statement
 
 The existing Microsoft 365 environment operates under a Microsoft 365 Business Standard subscription, which includes Microsoft Entra ID Free.
 
