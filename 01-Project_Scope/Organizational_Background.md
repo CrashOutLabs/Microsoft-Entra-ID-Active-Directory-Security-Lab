@@ -1,4 +1,4 @@
-1.1 Organizational Background
+## 1.1 Organizational Background
 
 The organization operates within the public works and utility construction industry, with business activities primarily focused on field operations, infrastructure development, project execution and contractor coordination.
 
@@ -10,20 +10,20 @@ As the organization expanded, business priorities remained concentrated on field
 
 Microsoft 365 has since become an integral component of the organization's daily operations, supporting:
 
-Corporate identity and authentication services.
+- Corporate identity and authentication services.
 
-Internal and external communications.
+- Internal and external communications.
 
-Project documentation and records management.
+- Project documentation and records management.
 
-Field reporting and photographic documentation.
+- Field reporting and photographic documentation.
 
-Microsoft Teams and SharePoint collaboration.
+- Microsoft Teams and SharePoint collaboration.
 
-OneDrive file storage and synchronization.
+- OneDrive file storage and synchronization.
 
-Corporate and personally owned mobile device access.
+- Corporate and personally owned mobile device access.
 
-Third-party application and business system integrations.
+- Third-party application and business system integrations.
 
 The organization's increasing reliance on these services has established a need for a structured security assessment, configuration hardening and long-term IT governance strategy.
