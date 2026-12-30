@@ -1,7 +1,6 @@
 # Microsoft-Entra-ID-Active-Directory-Security-Lab
-Develop a simulated enterprise environment demonstrating the deployment, administration, hardening, monitoring and troubleshooting of Microsoft identity infrastructure.
 
- ## Project Overview
+## Project Overview
 
 This project documents a structured cybersecurity posture assessment, identity and access management review, and security hardening initiative within an authorized production Microsoft 365 environment.
 
