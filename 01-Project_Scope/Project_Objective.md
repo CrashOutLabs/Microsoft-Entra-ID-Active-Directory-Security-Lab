@@ -1,4 +1,4 @@
-#1.3 Project Objective
+## 1.3 Project Objective
 
 The primary objective of this project is to conduct a comprehensive, risk-based security posture assessment and hardening initiative within the organization's existing Microsoft 365 environment.
 
